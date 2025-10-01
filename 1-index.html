@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brandon Aguilar — Carta & CV</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Import map (placeholder for libs if later needed) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "lenis": "https://cdn.jsdelivr.net/npm/@studio-freight/lenis@0.2.27/+esm"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header class="hero" id="hero">
+    <div class="hero-left">
+      <div class="eyebrow">Carta de Presentación</div>
+      <h1 class="name">BRANDON<br><span>AGUILAR</span></h1>
+      <p class="sub">Joven profesional · Soporte Técnico · Atención al Cliente</p>
+
+      <div class="contact">
+        <div>📞 <a href="tel:+18294876325">829‑487‑6325</a></div>
+        <div>✉️ <a href="mailto:brandoaguiliar@gmail.com">brandoaguiliar@gmail.com</a></div>
+        <div>📍 Santiago, República Dominicana</div>
+      </div>
+
+      <div class="cta-row">
+        <button class="btn primary" data-scroll-to="#highlights">Destacados</button>
+        <button class="btn ghost" id="downloadCv">Descargar CV</button>
+      </div>
+
+      <blockquote class="big-quote">“Compromiso, energía y actitud desde el primer día.”</blockquote>
+    </div>
+
+    <div class="hero-right" id="hero-media">
+      <div class="media-card" data-parallax>
+        <img src="https://r2.erweima.ai/imgcompressed/img/compressed_a629a7869316bddfdd12ad9bd8683db7.webp" alt="Brandon — imagen" />
+        <div class="media-mask">
+          <div class="role">Soporte Técnico & Atención</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation (sticky) -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">BRANDON AGUILAR</div>
+      <div class="nav-links">
+        <a href="#hero">Inicio</a>
+        <a href="#about">Carta</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#experience">Experiencia</a>
+        <a href="#contact">Contacto</a>
+      </div>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </nav>
+
+  <!-- About / Letter -->
+  <section class="panel" id="about" data-appear>
+    <div class="panel-inner">
+      <h2 class="panel-title">Carta de Presentación</h2>
+      <div class="two-col">
+        <div class="copy">
+          <p class="muted">25 de septiembre de 2025</p>
+          <p>Estimado/a [Nombre del encargado de selección],</p>
+
+          <p>Me presento con respeto y mucho entusiasmo para postularme al puesto de <strong>[Nombre del Puesto]</strong> en <strong>[Nombre de la Empresa]</strong>. Soy un joven trabajador, responsable y con muchas ganas de comenzar formalmente en el mundo laboral, aportando desde el primer día con compromiso, energía y buena actitud.</p>
+
+          <p>He tenido experiencias prácticas apoyando en una cafetería y en una tienda de ropa, donde aprendí a atender clientes, mantener el orden, trabajar bajo presión y ser puntual. También he realizado varios proyectos personales en el área tecnológica, como instalación de cámaras de seguridad, configuración de equipos y soporte básico de computadoras.</p>
+
+          <p>Estoy disponible de inmediato, con flexibilidad de horarios, y totalmente dispuesto a recibir capacitación y adaptarme a lo que la empresa necesite. Agradezco su tiempo y la oportunidad de ser considerado.</p>
+
+          <p>Con respeto y motivación,<br><strong>Brandon Aguilar</strong></p>
+
+          <div class="signature">
+            <div>📞 829‑487‑6325</div>
+            <div>✉️ brandoaguiliar@gmail.com</div>
+          </div>
+        </div>
+
+        <aside class="panel-aside">
+          <div class="quote-block">
+            <div class="quote-phrase">“Disponible, dispuesto y con ganas de aprender.”</div>
+          </div>
+
+          <div class="meta-card">
+            <h3>Datos</h3>
+            <ul>
+              <li>Localidad: Santiago, R.D.</li>
+              <li>Disponibilidad: Inmediata</li>
+              <li>Modalidad: Presencial / Remoto</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="panel red" id="highlights" data-appear>
+    <div class="panel-inner">
+      <h2 class="panel-title light">Highlights</h2>
+
+      <div class="highlights-grid">
+        <div class="highlight-card" data-tilt>
+          <div class="num">01</div>
+          <h4>Actitud y Puntualidad</h4>
+          <p>Siempre presente y con ganas de aportar desde el inicio.</p>
+        </div>
+
+        <div class="highlight-card" data-tilt>
+          <div class="num">02</div>
+          <h4>Soporte Técnico</h4>
+          <p>Instalación de cámaras IP, redes y mantenimiento básico de equipos.</p>
+        </div>
+
+        <div class="highlight-card" data-tilt>
+          <div class="num">03</div>
+          <h4>Atención al Cliente</h4>
+          <p>Trato amable, gestión de caja y trabajo en equipo bajo presión.</p>
+        </div>
+
+        <div class="highlight-card" data-tilt>
+          <div class="num">04</div>
+          <h4>Aprendizaje Rápido</h4>
+          <p>Disposición para recibir formación y adaptarme rápidamente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="panel" id="skills" data-appear>
+    <div class="panel-inner">
+      <h2 class="panel-title">Habilidades</h2>
+
+      <div class="skills-grid">
+        <div class="skill">
+          <h5>Técnicas</h5>
+          <ul>
+            <li>Microsoft Office (básico)</li>
+            <li>Instalación cámaras IP / routers</li>
+            <li>Mantenimiento de hardware</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h5>Atención</h5>
+          <ul>
+            <li>Comunicación efectiva</li>
+            <li>Gestión de caja y orden</li>
+            <li>Servicio en horas pico</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h5>Personales</h5>
+          <ul>
+            <li>Puntualidad y responsabilidad</li>
+            <li>Resolución de problemas</li>
+            <li>Actitud positiva</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Projects -->
+  <section class="panel" id="experience" data-appear>
+    <div class="panel-inner">
+      <h2 class="panel-title">Experiencia & Proyectos</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Cafetería — Santiago</div>
+          <div class="timeline-body">
+            Atención al público, preparación de pedidos, apoyo en caja y coordinación durante horas de alta demanda.
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Tienda de Ropa — Santiago</div>
+          <div class="timeline-body">
+            Organización de productos, atención al cliente y montaje de exhibidores.
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Proyectos Personales — Tecnología</div>
+          <div class="timeline-body">
+            Instalación de cámaras, configuración de redes y mantenimiento para familiares y conocidos.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer class="panel black" id="contact">
+    <div class="panel-inner">
+      <div class="contact-flex">
+        <div>
+          <h3>Contacto</h3>
+          <p>📞 <a href="tel:+18294876325">829‑487‑6325</a><br>✉️ <a href="mailto:brandoaguiliar@gmail.com">brandoaguiliar@gmail.com</a></p>
+        </div>
+
+        <div class="cta-stack">
+          <button class="btn primary" id="applyNow">Solicitar entrevista</button>
+          <button class="btn ghost" id="printCv">Imprimir / Guardar</button>
+        </div>
+      </div>
+
+      <p class="muted small">Referencias disponibles a solicitud • © 2025 Brandon Aguilar</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+
